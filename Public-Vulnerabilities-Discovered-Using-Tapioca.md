@@ -1,0 +1,6 @@
+- [Multiple Android applications fail to properly validate SSL certificates](https://www.kb.cert.org/vuls/id/582497)
+- [ThreatMetrix SDK for iOS fails to validate SSL certificates](https://www.kb.cert.org/vuls/id/767208)
+- [Samsung Magician fails to update itself securely](https://www.kb.cert.org/vuls/id/846320)
+- [Acronis True Image fails to update itself securely](https://www.kb.cert.org/vuls/id/489392)
+- [Akeo Consulting Rufus fails to update itself securely](https://www.kb.cert.org/vuls/id/403768)
+- [Pulse Secure Linux client GUI fails to validate SSL certificates](https://www.kb.cert.org/vuls/id/319904)
