@@ -1,7 +1,9 @@
 CERT Tapioca is a network-layer man-in-the-middle (MITM) proxy framework based on [mitmproxy](http://mitmproxy.org/). CERT Tapioca is installable on Red Hat Enterprise Linux, CentOS, Fedora, Ubuntu, OpenSUSE, and Raspbian.The primary modes of operation are
 
-Checking for apps that fail to validate certificates – Simply associate device to access point or connect to network and perform the activity. Any logged https traffic is from software that fails to check for a valid SSL chain.
-Investigating traffic of any http/https traffic – Install the root CA of the MITM software that you are using into the OS of the device that you are testing.
+- _Checking for apps that fail to validate certificates_ – Simply associate device to access point or connect to network and perform the activity. Any logged https traffic is from software that fails to check for a valid SSL chain.
+
+- _Investigating traffic of any http/https traffic_ – Install the root CA of the MITM software that you are using into the OS of the device that you are testing.
+
 For more details about CERT Tapioca, see the CERT/CC blog post [Announcing CERT Tapioca 2.0 for Network Traffic Analysis](https://insights.sei.cmu.edu/cert/2018/05/announcing-cert-tapioca-20-for-network-traffic-analysis.html).
 
 ## CERT Tapioca Blog Posts
